@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-ltQkTZr0.js";function t(e){return!n||!e.startsWith(`/images/`)||e.includes(`?`)?e:`${e}?v=${n}`}var n;function r(){return(r=e((()=>{n=typeof process<`u`?`mxx5ov19`:void 0})))()}export{r as n,t};
